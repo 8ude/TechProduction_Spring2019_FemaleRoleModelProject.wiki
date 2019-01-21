@@ -1,11 +1,11 @@
 ## ENT 3320 – Tech Production (Female Role Model Project)
 Tuesdays & Thursdays, 6-8:30 pm, V103a
 
-Professors: Corey Bertelsen and Tjasa Ferme
+Professors: Tjasa Ferme and Corey Bertelsen
 
-Email: crbertelsen@citytech.cuny.edu, tjasaferme@gmail.com
+Email: tjasaferme@gmail.com, crbertelsen@citytech.cuny.edu  
 
-Office Hours: Thursdays 3-5 pm
+Office Hours (Corey): Thursdays 3-5 pm
 
 Office Location: V203
 
@@ -87,9 +87,9 @@ HW: DevLog 1 - See GitHub (on Github wiki page): Write about people that you’v
 
 ## Week 2  - UNITY ENGINE
 
-Tuesday 2.6 – Introduction to Unity Engine (Scene/Game View, Importing, Prefabs, Adding Components)
+Tuesday 2.5 – Introduction to Unity Engine (Scene/Game View, Importing, Prefabs, Adding Components)
 
-Thursday 2.8 – Continued Unity Engine (Basic Scripting, adding scripts as components, the BCI)
+Thursday 2.7 – Continued Unity Engine (Basic Scripting, adding scripts as components, the BCI)
 
 HW: Create 3 sketches/diagrams of potential gameplay interactions using BCI - knowing what we do about the current limitations, what sort of gameplay could we create?
 
@@ -97,17 +97,18 @@ Extra: Review Unity Tutorial
 
 ## Week 3 – ASSET CREATION
 
-Tuesday 2.13 – HOLIDAY - LINCOLN’S BIRTHDAY - NO CLASS
+Tuesday 2.12 – HOLIDAY - LINCOLN’S BIRTHDAY - NO CLASS
 
-Thursday 2.15 - Introduction to 3D modeling with Maya
+Thursday 2.14 - Introduction to 3D modeling with Maya
 
 HW: Finish a prop, export as FBX
 
 ## Week 4 – TEAM PROTOTYPES
 
-Tuesday 2.19 – Project Management Overview; 
-NOTE - PUT THIS IN A SEPARATE PAGE ON THE GITHUB
+THIS IN THE PAGE “PROJECT PHASES” ON THE GITHUB
 Revisit the Design Document that we introduced at the start of class - we now have an idea of our end goal and tools, but there are still some project unknowns.  We will be completing two week-long “sprints” to test our team pipeline and investigate specific parts of the project.  First, we need to define goals for prototyping - what does our sub-team need to learn and test?  Some examples: modeling and texturing 3D assets for our avatar, building an interactive audio system, or  programming interactions.  What can we accomplish in a week?  What is our contribution to the development pipeline, and where might we encounter roadblocks?  
+
+Tuesday 2.19 – Project Management overview
 
 Thursday 2.21 – Intro to creating/editing sounds in Reaper 
 
@@ -117,59 +118,59 @@ Extra: AGILE development manifesto : http://agilemanifesto.org/principles.html ;
 
 ## Week 5 – TEAM PROTOTYPES 2
 
-Tuesday 2.27 – Rigging tutorial with the 3D modeling team
+Tuesday 2.26 – Rigging tutorial with the 3D modeling team
 
-Thursday 3.1 – Interactive audio tutorial with the audio team
+Thursday 2.28 – Interactive audio tutorial with the audio team
 
 HW: Finish Prototype 2, Update DevLog on the prototyping process.  What went well?  What did not?
 
 ## Week 6  - EVALUATING PROTOTYPES
 
-Tuesday 3.6 – Present the work of the last few weeks to your colleagues.  What went well? What did not?  What are the big challenges ahead for bringing the entire project together?  This is also a potential time for people to switch teams if they feel like they would be better suited in a different role
+Tuesday 3.5 – Present the work of the last few weeks to your colleagues.  What went well? What did not?  What are the big challenges ahead for bringing the entire project together?  This is also a potential time for people to switch teams if they feel like they would be better suited in a different role
 
-Thursday 3.8 – Production planning - start to form a collaborative design document that outlines all of the interaction, assets, world building, and design.  (link to examples)
+Thursday 3.7 – Production planning - start to form a collaborative design document that outlines all of the interaction, assets, world building, and design.  (link to examples)
 
 Homework - finish your team’s portion of the design document
 
 ## Week 7 – PRODUCTION, SCRIPTING
 
-Tuesday – 3.13 – Combining the work from the past 3 weeks; Tutorial - connecting scripts to each other
+Tuesday – 3.12 – Combining the work from the past 3 weeks; Tutorial - connecting scripts to each other
 
-Thursday – 3.15 - Tutorial - Connecting BCI values to material properties
+Thursday – 3.14 - Tutorial - Connecting BCI values to material properties
 
 ## Week 8 – PRODUCTION, TECHNICAL ART
 
-Tuesday 3.20 – Tutorial - Additional shader/material techniques
+Tuesday 3.19 – Tutorial - Additional shader/material techniques
 
-Thursday 3.22 – Tutorial - UV’s and textures in Maya
+Thursday 3.21 – Tutorial - UV’s and textures in Maya
 
 ## Week 9 – PRODUCTION, SOUND DESIGN
 
-Tuesday 3.27 – Tutorial - Audio synthesis techniques
+Tuesday 3.26 – Tutorial - Audio synthesis techniques
 
-Thursday 3.29 – Tutorial - 3D audio and immersive sound
+Thursday 3.28 – Tutorial - 3D audio and immersive sound
 
 HW: Prepare for the playtest
 
 ## Week 10 - PRODUCTION PLAYTEST MILESTONE 1
 
-Tuesday 4.3 – PLAYTEST with as many class members as possible.  The BCI takes time to become “trained,” so we will need to do 2 more playtests before the final show.
+Tuesday 4.2 – PLAYTEST with as many class members as possible.  The BCI takes time to become “trained,” so we will need to do 2 more playtests before the final show.
 
-Thursday 4.5 – Revisit and Revise the Game Design Document
+Thursday 4.4 – Revisit and Revise the Game Design Document
 
 HW: DevLog - how did the playtest go?  What do you think is the biggest challenge for your team?  The entire class?
 
 ## Week 11  – PRODUCTION
 
-Tuesday 4.10 – Iterate on your teams assets based on the last playtest
+Tuesday 4.9 – Iterate on your teams assets based on the last playtest
 
-Thursday 4.12 – Tutorial - Tweening, “Juice,” and the particle system
+Thursday 4.11 – Tutorial - Tweening, “Juice,” and the particle system
 
 ## Week 12 – PRODUCTION
 
-Tuesday 4.17 – PLAYTEST 2
+Tuesday 4.16 – PLAYTEST 2
 
-Thursday 4.19 – Tutorial - UI and Menus
+Thursday 4.18 – Tutorial - UI and Menus
 
 ## Week 13 – SPRING BREAK - NO CLASS
 
@@ -177,25 +178,25 @@ HW: Finish Production Tasks
 
 ## Week 14 – PRODUCTION AND PERFORMANCE PREP
 
-Tuesday 5.1 – PLAYTEST 3 - With a substantial portion of our development work completed, we now need to consider how we’re going to display this work.  Will it be an installation or a performance?  How are we going to entice people to want to participate?
+Tuesday 4.30 – PLAYTEST 3 - With a substantial portion of our development work completed, we now need to consider how we’re going to display this work.  Will it be an installation or a performance?  How are we going to entice people to want to participate?
 
-Thursday 5.3 – Sets design and projections
+Thursday 5.2 – Sets design and projections
 
 ## Week 15 – PRODUCTION AND PERFORMANCE PREP
 
-Tuesday 5.8 – Lighting and Audio Set Up
+Tuesday 5.7 – Lighting and Audio Set Up
 
-Thursday 5.10 – Final Playtest / ”Dress Rehearsal”
+Thursday 5.9 – Final Playtest / ”Dress Rehearsal”
 
 ## Week 16 – PERFORMANCE/INSTALLATION
 
-Tuesday 5.14 – Installing, performing and documenting the piece
+Tuesday 5.13 – Installing, performing and documenting the piece
 
-Thursday 5.16 – Installing, performing and documenting the piece
+Thursday 5.15 – Installing, performing and documenting the piece
 
 ## Week 17 – PERFORMANCE/INSTALLATION
 
-Tuesday 5.22 -  Final Review & Discussion - Critique  
+Tuesday 5.21 -  Final Review & Discussion - Critique  
 
 FINAL: Write up an “instructable” on the pipeline your team found most streamlined (See examples in Wiki), so that anyone can recreate it.
 
