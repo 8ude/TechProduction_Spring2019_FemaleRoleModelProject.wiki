@@ -77,7 +77,7 @@ Students and all others who work with information, ideas, texts, images, music, 
 
 ## Week Outline:
 
-## Week 1 - INTRODUCTION
+## Week 1 - INTRODUCTION (Project Phase 1 - See [Project Phases](https://github.com/8ude/TechProduction_Spring2019_FemaleRoleModelProject/wiki/Project-Phases) )
 
 Tuesday 1.29 – Overview of the Class, Introduction to the Female Role Model Project, Demos with BCI
 
@@ -85,7 +85,7 @@ Thursday 1.31 – Female Role Model Project In-Depth, Forming Teams, Introduce t
 
 HW: DevLog 1 - See GitHub (on Github wiki page): Write about people that you’ve admired at ages 10, 15, and present.  What kind of qualities do they have?  How do they express them?  How have you tried to replicate them, while still remaining your own person?
 
-## Week 2  - UNITY ENGINE
+## Week 2  - INTRODUCTION - UNITY ENGINE
 
 Tuesday 2.5 – Introduction to Unity Engine (Scene/Game View, Importing, Prefabs, Adding Components)
 
@@ -95,7 +95,7 @@ HW: Create 3 sketches/diagrams of potential gameplay interactions using BCI - kn
 
 Extra: Review Unity Tutorial
 
-## Week 3 – ASSET CREATION
+## Week 3 – INTRODUCTION - ASSET CREATION
 
 Tuesday 2.12 – HOLIDAY - LINCOLN’S BIRTHDAY - NO CLASS
 
@@ -103,7 +103,7 @@ Thursday 2.14 - Introduction to 3D modeling with Maya
 
 HW: Finish a prop, export as FBX
 
-## Week 4 – TEAM PROTOTYPES 
+## Week 4 – TEAM PROTOTYPES (Project Phase 2 - See [Project Phases](https://github.com/8ude/TechProduction_Spring2019_FemaleRoleModelProject/wiki/Project-Phases) )
 
 Tuesday 2.19 – Project Management overview
 
@@ -129,7 +129,7 @@ Thursday 3.7 – Production planning - start to form a collaborative design docu
 
 Homework - finish your team’s portion of the design document
 
-## Week 7 – PRODUCTION, SCRIPTING
+## Week 7 – PRODUCTION (Project Phase 3 - See [Project Phases](https://github.com/8ude/TechProduction_Spring2019_FemaleRoleModelProject/wiki/Project-Phases) )
 
 Tuesday – 3.12 – Combining the work from the past 3 weeks; Tutorial - connecting scripts to each other
 
@@ -173,7 +173,7 @@ Thursday 4.18 – Tutorial - UI and Menus
 
 HW: Finish Production Tasks
 
-## Week 14 – PRODUCTION AND PERFORMANCE PREP
+## Week 14 – PRODUCTION AND PERFORMANCE PREP (Project Phase 4 - See [Project Phases](https://github.com/8ude/TechProduction_Spring2019_FemaleRoleModelProject/wiki/Project-Phases) )
 
 Tuesday 4.30 – PLAYTEST 3 - With a substantial portion of our development work completed, we now need to consider how we’re going to display this work.  Will it be an installation or a performance?  How are we going to entice people to want to participate?
 
