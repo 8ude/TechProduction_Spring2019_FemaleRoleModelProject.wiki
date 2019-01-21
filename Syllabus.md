@@ -103,10 +103,7 @@ Thursday 2.14 - Introduction to 3D modeling with Maya
 
 HW: Finish a prop, export as FBX
 
-## Week 4 – TEAM PROTOTYPES
-
-THIS IN THE PAGE “PROJECT PHASES” ON THE GITHUB
-Revisit the Design Document that we introduced at the start of class - we now have an idea of our end goal and tools, but there are still some project unknowns.  We will be completing two week-long “sprints” to test our team pipeline and investigate specific parts of the project.  First, we need to define goals for prototyping - what does our sub-team need to learn and test?  Some examples: modeling and texturing 3D assets for our avatar, building an interactive audio system, or  programming interactions.  What can we accomplish in a week?  What is our contribution to the development pipeline, and where might we encounter roadblocks?  
+## Week 4 – TEAM PROTOTYPES 
 
 Tuesday 2.19 – Project Management overview
 
