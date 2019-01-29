@@ -1,1 +1,3 @@
-Welcome to the TechProduction_Spring2019_FemaleRoleModelProject wiki!  Please check the Sidebar for Syllabus, Assignments, and Additional Resources
+Welcome to the Tech Production Spring 2019 wiki!  
+
+Please check the Sidebar for Syllabus, Assignments, and Additional Resources
