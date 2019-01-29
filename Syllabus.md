@@ -17,7 +17,7 @@ In this course students will work collaboratively to develop a brain controlled 
 
 ## Course Goals:
 To give students an introduction to:
--  Unity, Maya, Emotiv system
+-  Unity, Maya, BrainBit system
 -  EEG-based controls and game design
 -  collaboration between people with different skills and backgrounds in a professional context
 -  design & development pipeline for experimental game projects
@@ -46,7 +46,7 @@ By the end of the course students will be able to:
 -  [Unity](https://unity3d.com/)
 -  [Maya](https://www.autodesk.com/products/maya/overview)
 -  [Fabric](http://www.tazman-audio.co.uk/)
--  [Emotiv](https://www.emotiv.com/)
+-  [BrainBit](https://brainbit.com/)
 -  [Reaper](https://www.reaper.fm/)
 
 
