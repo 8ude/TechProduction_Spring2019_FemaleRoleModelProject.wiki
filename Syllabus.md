@@ -47,7 +47,7 @@ By the end of the course students will be able to:
 -  [Maya](https://www.autodesk.com/products/maya/overview)
 -  [Fabric](http://www.tazman-audio.co.uk/)
 -  [BrainBit](https://brainbit.com/)
--  [Reaper](https://www.reaper.fm/)
+-  [Reaper](https://www.reaper.fm/) or another Digital Audio Workstation
 
 
 ## Expectations:
@@ -64,7 +64,7 @@ By the end of the course students will be able to:
 Attendance is required for every class. All graded work is done collaboratively in a lab environment, and everyone’s objectives are interdependent. If you miss class consistently, you will not be able to follow along or pass this class. Presence and participation are essential to the objectives of this R&D process. The project we are incubating is highly sequential; components build off each other.
 
 ## Grading Policy:
-You’re ability to learn, recreate & troubleshoot each phase of the pipeline will determine your teams’ grade.
+Your ability to learn, recreate & troubleshoot each phase of the pipeline will determine your teams’ grade.
 - 18% Unity Engine
 - 18% Character Creation & Rigging
 - 18% BCI controls
@@ -79,9 +79,9 @@ Students and all others who work with information, ideas, texts, images, music, 
 
 ## Week 1 - INTRODUCTION (Project Phase 1 - See [Project Phases](https://github.com/8ude/TechProduction_Spring2019_FemaleRoleModelProject/wiki/Project-Phases) )
 
-Tuesday 1.29 – Overview of the Class, Introduction to the Female Role Model Project, Demos with BCI
+Tuesday 1.29 – Overview of the Class, Introduction to the Female Role Model Project
 
-Thursday 1.31 – Female Role Model Project In-Depth, Forming Teams, Introduce the Design Document
+Thursday 1.31 – Female Role Model Project In-Depth, Forming Teams, Introduce the Design Document, Demos with BCI
 
 HW: DevLog 1 - See GitHub (on Github wiki page): Write about people that you’ve admired at ages 10, 15, and present.  What kind of qualities do they have?  How do they express them?  How have you tried to replicate them, while still remaining your own person?
 
@@ -89,7 +89,7 @@ HW: DevLog 1 - See GitHub (on Github wiki page): Write about people that you’v
 
 Tuesday 2.5 – Introduction to Unity Engine (Scene/Game View, Importing, Prefabs, Adding Components)
 
-Thursday 2.7 – Continued Unity Engine (Basic Scripting, adding scripts as components, the BCI)
+Thursday 2.7 – Continued Unity Engine (Basic Scripting, adding scripts as components, connecting to the BCI)
 
 HW: Create 3 sketches/diagrams of potential gameplay interactions using BCI - knowing what we do about the current limitations, what sort of gameplay could we create?
 
