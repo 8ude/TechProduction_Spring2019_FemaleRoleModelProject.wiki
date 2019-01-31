@@ -84,7 +84,9 @@ Tuesday 1.29 – Overview of the Class, Introduction to the Female Role Model Pr
 Thursday 1.31 – Female Role Model Project In-Depth, Forming Teams, Introduce the Design Document, Demos with BCI
 
 HW: DevLog 1 - On Github wiki page: 
+
 Part 1: Write about people that you’ve admired at ages 10, 15, and/or present.  What kind of qualities do they have?  How do they express them?  How have you tried to replicate them, while still remaining your own person?
+
 Part 2: Discuss one idea that your brainstorming team came up with.  What do you think would be the biggest challenge with it?  
 
 ## Week 2  - INTRODUCTION - BRAINSTORMING AND IDEATION
