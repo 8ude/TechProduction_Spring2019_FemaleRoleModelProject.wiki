@@ -83,17 +83,19 @@ Tuesday 1.29 – Overview of the Class, Introduction to the Female Role Model Pr
 
 Thursday 1.31 – Female Role Model Project In-Depth, Forming Teams, Introduce the Design Document, Demos with BCI
 
-HW: DevLog 1 - See GitHub (on Github wiki page): Write about people that you’ve admired at ages 10, 15, and present.  What kind of qualities do they have?  How do they express them?  How have you tried to replicate them, while still remaining your own person?
+HW: DevLog 1 - On Github wiki page: 
+Part 1: Write about people that you’ve admired at ages 10, 15, and/or present.  What kind of qualities do they have?  How do they express them?  How have you tried to replicate them, while still remaining your own person?
+Part 2: Discuss one idea that your brainstorming team came up with.  What do you think would be the biggest challenge with it?  
 
-## Week 2  - INTRODUCTION - UNITY ENGINE
+## Week 2  - INTRODUCTION - BRAINSTORMING AND IDEATION
 
-Tuesday 2.5 – Introduction to Unity Engine (Scene/Game View, Importing, Prefabs, Adding Components)
+Tuesday 2.5 – Project Introduction and Brainstorming (Continued) - watching the performance, narrowing down the project idea, BCI Demos
 
-Thursday 2.7 – Continued Unity Engine (Basic Scripting, adding scripts as components, connecting to the BCI)
+Thursday 2.7 – Unity Engine (Basic Scripting, adding scripts as components, connecting to the BCI)
 
 HW: Create 3 sketches/diagrams of potential gameplay interactions using BCI - knowing what we do about the current limitations, what sort of gameplay could we create?
 
-Extra: Review Unity Tutorial
+Extra: Review Unity Tutorials
 
 ## Week 3 – INTRODUCTION - ASSET CREATION
 
