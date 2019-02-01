@@ -85,9 +85,9 @@ Thursday 1.31 – Female Role Model Project In-Depth, Forming Teams, Introduce t
 
 HW: DevLog 1 - On Github wiki page: 
 
-Part 1: Write about people that you’ve admired at ages 10, 15, and/or present.  What kind of qualities do they have?  How do they express them?  How have you tried to replicate them, while still remaining your own person?
+Part 1: Write about a moment with a close friend or relative that was very important in forming who you are today.
 
-Part 2: Discuss one idea that your brainstorming team came up with.  What do you think would be the biggest challenge with it?  
+Part 2: Write some ideas about 
 
 ## Week 2  - INTRODUCTION - BRAINSTORMING AND IDEATION
 
