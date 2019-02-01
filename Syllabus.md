@@ -87,7 +87,7 @@ HW: DevLog 1 - On Github wiki page:
 
 Part 1: Write about a moment with a close friend or relative that was very important in forming who you are today.
 
-Part 2: Write some ideas about 
+Part 2: Write some ideas about how we're going to make a game involving identity, role models, and gender.  Maybe think about how we can make a game that reflects our values about role models.  Should this game be one player?  Multiplayer?  What kind of challenges and interactions should we include?
 
 ## Week 2  - INTRODUCTION - BRAINSTORMING AND IDEATION
 
