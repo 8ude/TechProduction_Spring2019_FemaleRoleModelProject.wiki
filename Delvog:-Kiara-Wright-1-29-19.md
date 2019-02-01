@@ -1,0 +1,7 @@
+ Tech Production Female Role Model Project
+Devlog: Kiara Wright 
+
+	During the first class and how it played out made me think of one thing. Based off of the machines that was used in class and what it is used for and what it can do reminded me of a game i once played on the PS4. The game was called Detroit - Become Human. i can not recall the name of the machine that was used, but the machine is device that is placed on the persons head to control the movement of a cube on a computer program. The machine makes me think of the future when i look at it. It makes me think that one day the world will use these machines. 
+	Going back to the game Detroit. the game Detroit - Become human is a game of artificial
+intelligence androids that are soon to replace humans themselves. The androids become deviants once they have emotions like humans. like they show a signs of fear , love , hate etc. The androids can read into another androids memories by just touching one another arm and or body. Also they can transfer information with eye contact. With the machines we used in class is almost similar to that, but in the sense of us giving signals to the machine to do certain actions on the computer program through brain waves. 
+     
