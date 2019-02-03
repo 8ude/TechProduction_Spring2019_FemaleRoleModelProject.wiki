@@ -1,4 +1,4 @@
-`<audio src="audio.mp3" controls preload></audio>`
+<audio src="audio.mp3" controls preload></audio>
 
 # Dear DevLog,
 
