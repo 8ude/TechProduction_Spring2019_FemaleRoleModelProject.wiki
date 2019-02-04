@@ -8,7 +8,7 @@ I didn't want to mention this before in previous classes but I actually did had 
 
 ## Part 2
 
-I do have one idea for a role model game. Since this is one of those head-controlled game, how about a game where we can draw the head of the person who inspires us most. Usually, we all remember the people who helped lead us in the right direction or gave us knowledge on how to survive in this world. 
+I do have one idea for a role model game. Since this is one of those head-controlled games, how about a game where we can draw the head of the person who inspires us most. Usually, we all remember the people who helped lead us in the right direction or gave us knowledge on how to survive in this world. 
 
 I think the game would best be played by a single player because some of us might not feel comfortable sharing and there is the chance that an unauthorized user may enter and attempt to use our role models against us. If we do agree on multiplayer, each player can dream up their desired role model and whoever's model can gain the most inspiration will win.
 
