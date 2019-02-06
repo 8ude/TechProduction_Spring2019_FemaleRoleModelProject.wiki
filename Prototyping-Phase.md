@@ -1,4 +1,4 @@
-## We have 3 Prototypes to make:
+**We have 3 Prototypes to make:**
 
 **Prototype 1:**
 Mirror prototype - as the user focuses their attention, the model in the mirror changes from a less desirable form to a more desirable one.
