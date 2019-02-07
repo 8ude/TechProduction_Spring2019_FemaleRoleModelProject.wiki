@@ -10,3 +10,4 @@ Requires this other Software (windows-only):
 https://neurorehabilitation.m-iti.org/tools/en/rehapanel
 
 [Emotiv's Community SDK](https://github.com/Emotiv/community-sdk/tree/master/examples_basic)Emotiv's Community SDK - no longer supported, but we might be able to build a working unity plugin if we do a little digging.  Looks like it will require a C++ compiler - either using XCode or Windows.  We could also try the rolling ball project in examples_basic/unity 
+
