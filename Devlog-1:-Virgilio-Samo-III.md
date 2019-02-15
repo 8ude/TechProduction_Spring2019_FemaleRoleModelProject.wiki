@@ -1,4 +1,4 @@
-# Dear DevLog,
+# Dear Devlog,
 
 You may not know me and I may not know you. For all cases, my name is Virgilio Samo III and I will be your friend for the duration of this Female Role Model Tech Production class. I was going to meet you earlier originally but there was a problem in accessing this repository so I turn in my first assignment by hand which I still have due to the professor's orders. Every assignment involving us will be recorded by you, Devlog, so we will get to know each other very well. Too bad I couldn't add music to make things more interesting but I suppose silent entries are cool too.
 
