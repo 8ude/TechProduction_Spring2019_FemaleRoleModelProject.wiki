@@ -109,9 +109,9 @@ HW: Finish a prop, export as FBX
 
 ## Week 4 – TEAM PROTOTYPES (Project Phase 2 - See [Project Phases](https://github.com/8ude/TechProduction_Spring2019_FemaleRoleModelProject/wiki/Project-Phases) )
 
-Tuesday 2.19 – Project Management overview
+Tuesday 2.19 – Working on Prototype 1
 
-Thursday 2.21 – Intro to creating/editing sounds in Reaper 
+Thursday 2.21 – Project Management and Agile
 
 HW: Finish prototype 1
 
