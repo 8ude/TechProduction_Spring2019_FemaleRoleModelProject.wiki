@@ -6,7 +6,7 @@ For some strange reason, the Alienware computers are not allowing any login nor 
 
 ## Final thoughts
 
-Sometimes, the best option is to retreat and fight another day. When I worked with Unity, it was like it was from another planet and I couldn't understand one inch of it dialect. However, it did warm up to me eventually and although my coding skills are okay, it still remains one of my greatest weaknesses. I know some of them might be disappointed but I'll do my best even when faced with certain defeat. Who knows. Maybe I'll be great at it someday. Only time will tell.
+Sometimes, the best option is to retreat and fight another day. When I worked with Unity, it was like it was from another planet and I couldn't understand one inch of its dialect. However, it did warm up to me eventually and although my coding skills are okay, it still remains one of my greatest weaknesses. I know some of them might be disappointed but I'll do my best even when faced with certain defeat. Who knows. Maybe I'll be great at it someday. Only time will tell.
 
 
 Your friend,
