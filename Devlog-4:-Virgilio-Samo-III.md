@@ -1,6 +1,6 @@
 # Dear Devlog,
 
-Either our class is really slow or nobody is posting any work. Before we get to the bad news, some good news I would like to share. I have improved and sent the character prompts to the coding team and heard my voices recorded during last week's session. Professor Tjasa still couldn't stop laughing at my voice but I'll be honest. I'm just too damn good at this thing. Unfortunately, here comes the bad news. Remember those gender stereotypes that my class had to come up for homework? I was told to search through the GitHub and slack for all the stereotypes that were discussed. Guess how many posted them? One. Who was that one? ME. ME, ME, ME!! 
+Either our class is really slow or nobody is posting any work. Before we get to the bad news, some good news I would like to share. I have improved and sent the character prompts to the coding team and heard my voices recorded during last week's session. Professor Tjasa still couldn't stop laughing at my voice but I'll be honest. I'm just too damn good at this thing. Unfortunately, here comes the bad news. Remember those gender stereotypes that my class had to come up for homework? I was told to search through the GitHub and Slack for all the stereotypes that were discussed. Guess how many posted them? One. Who was that one? ME. ME, ME, ME!! 
 
 To make up for allllllll the lack of content, I am now forced to come up with **FIFTEEN BLEEPING** more stereotypes for each gender. That is sooooo wrong but you know what? I don't give a flying **bleep**. So lo and behold, here are some more stereotypes including the ones I did before that I had to write all by myself. **BLEEP**, MAN!!!
 
@@ -53,7 +53,7 @@ To make up for allllllll the lack of content, I am now forced to come up with **
 
 ## Final Thoughts
 
-They say that we are different for a reason. Why if I say that there is more than one? Men and women waaaaay back in the past used to be very separate because of their biological nature. Stereotypes have long plagued this planet which further divides humankind into unequal parts. Now, those differences are slim to none as we become more accepting of one another. For me, I will one day master this equality and prove once again that the balance is important. I will write you again next time. Farewell.
+They say that we are different for a reason. What if I say that there is more than one? Men and women waaaaay back in the past used to be very separate because of their biological nature. Stereotypes have long plagued this planet which further divides humankind into unequal parts. Now, those differences are slim to none as we become more accepting of one another. For me, I will one day master this equality and prove once again that the balance is important. I will write you again next time. Farewell.
 
 
 Your friend,
