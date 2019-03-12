@@ -4,7 +4,7 @@ Finally, we get to move on to the next prototype. I was looking forward to worki
 
 So I was assigned to make a playground as one of the scenarios for the next prototype. Prototype 2, to be exact. The professors had decided on two environments to work on and the second one is workplace and it was all thanks to me for creating these scenarios in the first place. So I looked up some assets for the playground and choosing the ones that I like best. I also thought about what things does a playground have. Every one is different but the ideal playground would have a swing set, a slide castle, a spinning wheel of death (my name for it and no, it doesn't kill anybody), a horse spring ride, basketball court, sprinklers and all other types of **bleep**. Frankly, there are a bunch of things we can do but because of time, we may have to limit ourselves to just a few assets.
 
-Honestly, I'm sure what I am doing at this time. I'm just sitting here, frozen in fear and looking at my computer screen, hoping that something would just pop out and guide me. I just need a inspiration...a miracle, perhaps. Anything that would help me get past this obstacle. Oh well, I'll just wing it and maybe it will work out in the end.....I hope.
+Honestly, I'm not sure what I am doing at this time. I'm just sitting here, frozen in fear and looking at my computer screen, hoping that something would just pop out and guide me. I just need a inspiration...a miracle, perhaps. Anything that would help me get past this obstacle. Oh well, I'll just wing it and maybe it will work out in the end.....I hope.
 
 ### Final Thoughts
 
