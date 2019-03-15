@@ -72,6 +72,19 @@ Your ability to learn, recreate & troubleshoot each phase of the pipeline will d
 - 18% Performance Installation
 - 10% Participation & Attendance
 
+Addendum (March 14) - I'm finding that this grading rubric no longer reflects the goals and team dynamics of the class.  The revised rubric is as follows:
+
+- 15% Participation
+- 15% Attendance
+- 70% Class Project, consisting of
+  - Visual Design and Animation
+  - Audio Design and Implementation
+  - Unity Scripting and Gameplay Logic
+  - BCI Controls
+  - Installation and Documentation
+
+In accordance with CUNY Attendance policy (more information here http://www.citytech.cuny.edu/current-student/docs/StudentHandbook.pdf) excessive absences, that total 10% or more of the overall course time, will result in a grade of WU (unofficial withdrawal). WU grades count as F's when calculating GPA.
+
 ## Academic Integrity Policy:
 Students and all others who work with information, ideas, texts, images, music, inventions, and other intellectual property owe their audience and sources accuracy and honesty in using, crediting, and citing sources. As a community of intellectual and professional workers, the College recognizes its responsibility for providing instruction in information literacy and academic integrity, offering models of good practice, and responding vigilantly and appropriately to infractions of academic integrity. Accordingly, academic dishonesty is prohibited in The City University of New York and at New York City College of Technology and is punishable by penalties, including failing grades, suspension, and expulsion. The complete text of the College policy on Academic Integrity may be found in the catalogue.
 
