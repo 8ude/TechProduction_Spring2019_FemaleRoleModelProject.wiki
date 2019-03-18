@@ -152,17 +152,16 @@ Tuesday – 3.12 – Combining the work from the past 3 weeks; Tutorial - connec
 
 Thursday – 3.14 - Tutorial - Connecting BCI values to material properties
 
-## Week 8 – PRODUCTION, TECHNICAL ART
+## Week 8 – PRODUCTION
 
-Tuesday 3.19 – Tutorial - Additional shader/material techniques
-
-Thursday 3.21 – Tutorial - UV’s and textures in Maya
+Tuesday 3.19 – Production Tasks (Corey gone)
+Thursday 3.21 – Production Tasks (Corey gone)
 
 ## Week 9 – PRODUCTION, SOUND DESIGN
 
-Tuesday 3.26 – Tutorial - Audio synthesis techniques
+Tuesday 3.26 – Production Tasks (Focus on Audio Implementation)
 
-Thursday 3.28 – Tutorial - 3D audio and immersive sound
+Thursday 3.28 – Production Tasks (Focus on SFX Design)
 
 HW: Prepare for the playtest
 
