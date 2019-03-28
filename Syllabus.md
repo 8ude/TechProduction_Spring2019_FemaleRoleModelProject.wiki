@@ -155,6 +155,7 @@ Thursday – 3.14 - Tutorial - Connecting BCI values to material properties
 ## Week 8 – PRODUCTION
 
 Tuesday 3.19 – Production Tasks (Corey gone)
+
 Thursday 3.21 – Production Tasks (Corey gone)
 
 ## Week 9 – PRODUCTION, SOUND DESIGN
