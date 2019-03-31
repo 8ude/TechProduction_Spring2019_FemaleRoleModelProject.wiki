@@ -10,4 +10,4 @@ Confidence can go a long way whether you are giving a speech, starting a new job
 
 Your friend,
 
-Virgilo Samo III
+Virgilio Samo III
