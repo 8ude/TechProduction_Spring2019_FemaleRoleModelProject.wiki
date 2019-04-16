@@ -26,7 +26,7 @@ If we have conflicts in binary files (pretty much anything that isn't code), we 
 
 Let's say that we're done with the feature we were working on, we've pushed to our branch, and want to merge it with the master - to do this, we need to submit a pull request.
 
-Go onto the github website. ![Go to branches, and navigate to your own branch](https://imgur.com/a/UpQKEJL)
+Go onto the github website. ![Go to branches, and navigate to your own branch](https://i.imgur.com/1T93DCA.png)
 
 
 
