@@ -161,7 +161,7 @@ Everyone is making good progress so far. The narrative team is coming up with so
 I know that I am in class right now but I believe in doing multiple things at one time. That's why when I'm done here, I'm going to play some Fortnite because the current season ends in two days. There are still some goodies I want to get so I'm going into overdrive to get everything done for the day. It was rather quiet today so I don't think there isn't anything much to report on. However, I will say that I will update my contributions after this so that the rest pf the teams can use them to further their part of the project too.
 
 
-### Final Thoughts
+## Final Thoughts
 
 Everyone has strengths and everyone has weaknesses. Everyone is best at something but no one is best at everything. There is a reason why we are considered a flawed species and for a long time now, I have grown to accept that fact. I may not know everything but I do know this. I will strive to be better than my enemies so that I can have enough power to protect the weak. Sometimes, it is perfectly fine to ask for help when you need it and there is no shame to admit it. I know because I used to be strongly independent all the time. Well, Devlog, one month has officially passed. However, there is still much more work to be done. I'll write you again when I have enough content to report.
 
@@ -178,7 +178,7 @@ I can't believe what I am hearing. Are they telling me that we are reverting bac
 
 At this point, we are brainstorming new ideas and figuring out some ways to make up for lost time. An avatar build sounds good to me as people, including myself, like to star in our own adventures and games. I also like that there is this inner voice that constantly attempts to keep you lock into the general stereotypes. Obey or defy. The choice is yours.
 
-### Final Thoughts
+## Final Thoughts
 
 They say that your first gut or instinct is usually the right one. However, in some cases, an alternative solution is the way to go. To put it more simply, that idea you were working on for so long may suddenly turn out to be not so great. Every project and person will change later on and it is our job to adjust and adapt to those changes. Take men and women, for example. As we learned in history, both genders were locked in very specific roles. Overtime, they became stereotypes but even that isn't always the way of life. Now, there isn't a difference in the gender roles as we became more accepting and equal to one another. Well, I must go. I'll write you again next time.
 
@@ -197,7 +197,7 @@ So I was assigned to make a playground as one of the scenarios for the next prot
 
 Honestly, I'm not sure what I am doing at this time. I'm just sitting here, frozen in fear and looking at my computer screen, hoping that something would just pop out and guide me. I just need a inspiration...a miracle, perhaps. Anything that would help me get past this obstacle. Oh well, I'll just wing it and maybe it will work out in the end.....I hope.
 
-### Final Thoughts
+## Final Thoughts
 
 Everyone has strengths and everyone has weaknesses. I know that no one wants to feel weak but at the same time, we can't help it. Take myself, for example. Sure I can be confident but deep inside, my body says that I need to retreat and regroup. Sometimes, the work you did may end up being the greatest thing you have ever done, even though to others, it may look mediocre at best. All that matters is that you should be proud that you attempted and did something at the very least. It means that you are willing to try something new and that new thing that happened in your life may end up being worthy of your favorite things to do. Well, Devlog, it's time for me to go. I'll take my own advice at heart and do something productive. 
 
@@ -215,7 +215,7 @@ One of our main professors is out to a conference somewhere and we have this ver
 
 I am actually excited to get started. By the way, did you know there is a Super SMASH Bros tournament happening right now? I was called in to actually take some photos and video. Holy hell, these guys are good and I would have probably been eliminated right away since my only experience is Melee. Still, it would have been nice to at least try. Moving on, our small class is doing the animations, drawing a devil (which looks waaaaay cooler than mine), polishing up the scenarios, and doing voice-overs of the script (my kind of job). All in all, we had a good day and I am going to miss prof. Nisma subbing the class......I'm not gonna cry.....I am definitely not gonna cry.....okay, maybe a little.
 
-### Final Thoughts
+## Final Thoughts
 
 It doesn't matter if you have just one person or an army for your project. All that matters is completing it. As for people who are only here temporarily, make sure your first impressions count so that person can remember you for years to come. If you happen to be assigned to a task which you are not so great on, either do your best or designate someone who is. Something can always be done each day, even if that something is changing a light bulb, gather assets, or even help a friend who is in need. Well, Devlog, I gotta go. More work to be done.
 
@@ -232,7 +232,7 @@ Last class was pretty good. Prof. Corey has returned to us so I'm glad he had fu
 
 You are not going to believe this, Devlog, but out of all the people to voice the female devil, Dimple was chosen. I'm still surprised at this and I am impressed on how cool and good she sounds when I listened to the recordings. I also did thank her for helping me out as well for other things and that was greatly appreciated. From there, there isn't much to tell you about as I was responsible for splicing the audio and saving all the good parts in separate files to upload to the class folder in Google Drive. All in all, that was a good day.
 
-### Final Thoughts
+## Final Thoughts
 
 Confidence can go a long way whether you are giving a speech, starting a new job, or even asking that cute boy or girl on a date. I may be confident but there are at time when I am not. There was a time where I doubt myself up to a point where I can never get past my problem. On that same day, I learned something that changed my outlook. There are good days and there are bad days. You need them both in order to further improve yourself and the lives of others so that your balance doesn't shift too far in either direction. It also serves as a reminder that I cannot expect the best nor expect the worst. I can only expect the in-between. Time for me for go, Devlog. Only a month and a half to complete this project.
 
@@ -249,7 +249,7 @@ We are finally able to test out the prototype one and the brain game is showing 
 
 I'm still laughing because the voice-overs were just too funny. The part when I OOOHMMMMM had me dying the whole time, not literally. I know....I'm just that good. Anyway, I also took some time to look around and the scenarios are really coming together pretty well. Kiara's mud puddle looks great and Alexandria's office scene is spot-on. All in all, everyone is making good progress. Unless we can figure what went wrong in the prototype, all that work we did may all be in vain. Let's hope that it will not come to that.
 
-### Final Thoughts
+## Final Thoughts
 
 Every day is a struggle but also an opportunity to learn from it. Sometimes, you may scratch your head and ponder at a task for long periods of time and still get nothing. What you may not realize is that while you work on something, a tiny error may hide somewhere and that one bit can throw your project off-balance. That's why it is always good to balance work and fun so that you can prevent yourself from being too chill or too fun. The answers you seek will come eventually but not in the ways you expected. In short, maintain your balance and your life will be in balance too. We're getting close, Devlog. It's time for me to go. 
 
@@ -266,7 +266,7 @@ Here we are. The last month of the semester. I can't believe that this is finall
 
 As for everyone in the class, I see all of the work coming together quite nicely. I do like Andy's intro of the game when all the gender blocks started filling the screen. I also like that there is a selection screen where the male and female avatar models wave at you when you hover over them. Overall, I think we will be ready in two weeks which is also the last time we will meet. Awwwww, I was just getting comfortable around these guys and gals. Oh well. It is what it is.
 
-### Final Thoughts
+## Final Thoughts
 
 The amount of time you spend with one or more people does not dictate the strength of your relationships. Everyone knows that even one mistake can cost people and projects a lot of problems in the long run. That's why I don't let myself get too attached to the people I worked with because there will come a day that I will never see them again. However, there are instances where that person may become the best thing in your life and who knows, both of you may grow to like and even love each other. The lesson overall is that is to use the time you have productively and wisely. Farewell for now.
 
