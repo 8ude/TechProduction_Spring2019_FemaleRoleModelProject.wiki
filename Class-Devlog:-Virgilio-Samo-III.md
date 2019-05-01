@@ -256,3 +256,20 @@ Every day is a struggle but also an opportunity to learn from it. Sometimes, you
 Your friend,
 
 Virgilio Samo III
+
+
+# 5/1/19
+
+# Dear Devlog,
+
+Here we are. The last month of the semester. I can't believe that this is finally happening. Oh yeah, sorry for not writing much sooner. Spring break can really make you forget things hahaha. Anyway, time for updates. From last class, I worked on the celebrity sound bits in which I extracted parts of the audio that prof. Tjasa wanted and put them into the Google Drive. I also submitted two documents, a trailer script and a video idea. Tjasa LOVED my work....well, almost all of it and guess what? Malala might get replaced with another female celebrity because I heard that she was "too complicated" to use. In case you're wondering what the **bleep** I'm talking about, I mean that our game will not feature Malala as one of the choices. 
+
+As for everyone in the class, I see all of the work coming together quite nicely. I do like Andy's intro of the game when all the gender blocks started filling the screen. I also like that there is a selection screen where the male and female avatar models wave at you when you hover over them. Overall, I think we will be ready in two weeks which is also the last time we will meet. Awwwww, I was just getting comfortable around these guys and gals. Oh well. It is what it is.
+
+### Final Thoughts
+
+The amount of time you spend with one or more people does not dictate the strength of your relationships. Everyone knows that even one mistake can cost people and projects a lot of problems in the long run. That's why I don't let myself get too attached to the people I worked with because there will come a day that I will never see them again. However, there are instances where that person may become the best thing in your life and who knows, both of you may grow to like and even love each other. The lesson overall is that is to use the time you have productively and wisely. Farewell for now.
+
+Your friend,
+
+Virgilio Samo III
