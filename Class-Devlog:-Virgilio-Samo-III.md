@@ -273,3 +273,23 @@ The amount of time you spend with one or more people does not dictate the streng
 Your friend,
 
 Virgilio Samo III
+
+
+# 5/9/19
+
+# Dear Devlog,
+
+What's up, buddy? Did you miss me? I know I did. Well, I have good news to share with you. The Female Role Model project is almost completed. Everyone, including me, is working hard to make sure that it works and is worthy enough for the Spring show. As of now, we are fixing up some errors and compatibility issues since Unity can be a piece of **bleep** for not being able to read and load the files because of "different versions". That's one of the reasons why I dislike Unity. It should be called Separation since it failed to "unite" different works together. Uggggggh!!!!
+
+Anyway, Andy came up with this brilliant idea. A credit scene with all our names and titles. I was known as the Assets Manager because I was in charge of finding and tweaking various audio and video files so that Unity can accept them without difficulty. I know what you're thinking: "Any fool can do that." However, it takes a lot of patience and time to find the assets that not only fits within our project but to convey the message that the female population deserves a lot of respect and recognition for putting up with all the crap they had to go through for centuries. 
+
+In all honesty, I do agree and even though the project can be an pain in the butt sometimes, the people I worked with made it all better and I wouldn't trade them for anyone else, especially my professors who are the cores of this operation. Only one more class remains and this may be the last time I'll write to you. Don't worry, I'll return soon with more news to share.
+
+## Final Thoughts
+
+Some say that it's best to work alone. Others may say that working together is the way to go. Both theories have their own strengths and weaknesses but it is the individual in question that has the power to choose his/her own preference. Of course, they can change at anytime and as hard-workers, we have grown and adapt to these changes because the environment calls for it. I didn't understand jack squat about teamwork because I always prefer to work alone. I now realize that I was wrong. The reason for that is because I did not accept and embrace the people around me. Now, I can count on them whenever I need them. Farewell for now, my friend.
+
+
+Your friend,
+
+Virgilio Samo III
