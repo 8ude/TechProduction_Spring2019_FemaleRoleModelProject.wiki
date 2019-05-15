@@ -293,3 +293,23 @@ Some say that it's best to work alone. Others may say that working together is t
 Your friend,
 
 Virgilio Samo III
+
+
+# 5/15/19
+
+# Dear Devlog,
+
+I know I was supposed to write yesterday but this sickness is limiting my actions. It was our last chance to get everything done before we present our Female Role Model Project to the Spring Show. Everyone is in full swing at the moment, scrambling left and right to put final touches and assets together and trust me, it's chaos. Anyway, I was supposed to make more audio recording but because of my sore throat, I'm not sure if I can deliver. However, I did make a promise and I plan on keeping it, even it means putting my body through more stress. 
+
+I do have a confession to make. I wish I could have done more in terms of animations, art work, etc. Also, yesterday was our last class and sadly, I had to sit away from the group. Despite my voice, I was able to get some audio work done that day. Afterwards, I worked on my project some more. I do want to thank Profs. Tjasa, Corey, and Nisma as wel as my peers for a great semester. No matter how the project turns out, the public will certainly approve.
+
+## The Final FINAL Thoughts
+
+From start to finish, the people you are assigned with can either be your greatest allies or your greatest enemies. Sometimes, you have to do what is necessary to finish whatever tasks you have first, even if it means leaving others behind. I learned in the end that I can never judge someone early unless I get to know them first. It's a good thing I did because I would have had a very different first impression. 
+
+Well,....it seems my time is up. Devlog, you have been such a great listener and a great makeshift flight recorder. My only wish is for the next group to experience our tale and what we have accomplished to get this far. And now,.....this is Virgilio Samo III A.K.A. Chito2500....signing off for the last time. Do take care, my friend. You will forever be in my memories.
+
+
+Your Best Friend,
+
+Virgilio Samo III
